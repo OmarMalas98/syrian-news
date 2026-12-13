@@ -128,3 +128,7 @@ You can add more from the admin page. All article content belongs to its publish
 ## Model
 
 Jais is released under Apache 2.0. It is downloaded separately through Ollama and isn't included in this repository.
+
+## License
+
+The code in this repository is released under the [MIT License](LICENSE). The license doesn't cover news content from publishers, which belongs to them.
