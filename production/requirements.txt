@@ -1,0 +1,4 @@
+beautifulsoup4==4.14.3
+fastapi==0.115.12
+psycopg[binary]==3.2.9
+uvicorn==0.34.3

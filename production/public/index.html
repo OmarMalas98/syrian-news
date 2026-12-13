@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>كيف نقلوها؟</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header><div class="wrap mast"><a href="/">كيف نقلوها<span>؟</span></a><a class="nav-link" href="/admin">إدارة المصادر</a></div></header>
+<main class="wrap">
+<section class="intro"><h1>نفس الخبر.<br>كيف نقلوه؟</h1><p>تغطيات من مصادر مختلفة، مع العبارات التي يستند إليها التحليل.</p></section>
+<div class="toolbar"><h2>أحدث المقارنات</h2><p id="progress" role="status" aria-live="polite">جارٍ جلب الأخبار…</p></div>
+<form id="search" class="search" role="search">
+  <label for="query">ابحث في الأرشيف</label>
+  <div><input id="query" maxlength="100" placeholder="عنوان، موضوع، أو اسم مصدر"><button type="submit">بحث</button><button type="button" id="reset" class="quiet">مسح</button></div>
+</form>
+<p class="hint">يجمع النظام التغطيات المرجّح ارتباطها بالحدث نفسه، ويطابق الاقتباسات مع النص المتاح. افتح المصدر للتحقّق من السياق.</p>
+<div id="events"></div>
+<nav class="paging" aria-label="صفحات المقارنات">
+  <button id="previous" type="button" hidden>السابق</button>
+  <button id="next" type="button" hidden>التالي</button>
+</nav>
+<details class="feeds"><summary>حالة مصادر الأخبار</summary><ul id="feeds"></ul></details>
+</main>
+</body>
+</html>

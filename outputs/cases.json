@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sana-review",
+    "url": "https://sana.sy/locals/2637514/",
+    "text": "وزير الإدارة المحلية يوجّه بإعادة دراسة تعرفة النقل الداخلي في المحافظات",
+    "stage": "review",
+    "voice": "official"
+  },
+  {
+    "id": "enab-intent",
+    "url": "https://www.enabbaladi.net/833971/",
+    "text": "\"نقل\" ريف دمشق تعتزم خفض تعرفة \"السرافيس\" 20%",
+    "stage": "planned",
+    "voice": "official"
+  },
+  {
+    "id": "thawra-unchanged",
+    "url": "https://thawra.sy/report/بعد-انخفاض-المازوت-أجور-المواصلات-ثاب/",
+    "text": "بعد انخفاض المازوت.. أجور المواصلات ثابتة بانتظار التعرفة الجديدة",
+    "stage": "unchanged",
+    "voice": "unattributed"
+  },
+  {
+    "id": "sana-applied-2025",
+    "url": "https://sana.sy/economy/2336088/",
+    "text": "محافظة دمشق تبدأ تطبيق التعرفة الجديدة المخفضة لخطوط النقل الداخلي",
+    "stage": "implemented",
+    "voice": "official"
+  },
+  {
+    "id": "dialect-complaint",
+    "text": "ركبت السرفيس اليوم ودفعت متل مبارح. السائق قال إنو ما وصله شي عن تخفيض الأجرة.",
+    "stage": "unchanged",
+    "voice": "rider"
+  },
+  {
+    "id": "dialect-rumor",
+    "text": "عم يقولوا إنو الأجرة رح تنزل بكرا، بس ما حدا بيعرف مين طلع هالحكي.",
+    "stage": "planned",
+    "voice": "unattributed"
+  }
+]

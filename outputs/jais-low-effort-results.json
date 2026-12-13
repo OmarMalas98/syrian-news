@@ -1,0 +1,106 @@
+{
+  "model": "hf.co/IFM/Jais-3-3.7B-GGUF:Q4_K_M",
+  "configuration": "Native low-effort chat template, English instructions, 640-token cap, parsed prompt-only JSON",
+  "total": 6,
+  "stage_correct": 4,
+  "voice_correct": 6,
+  "quote_in_input": 6,
+  "cases": [
+    {
+      "id": "sana-review",
+      "expected": {
+        "stage": "review",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "review",
+        "voice": "official",
+        "quote": "يوجّه بإعادة دراسة تعرفة النقل الداخلي"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 7.23
+    },
+    {
+      "id": "enab-intent",
+      "expected": {
+        "stage": "planned",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "planned",
+        "voice": "official",
+        "quote": "تعتزم خفض تعرفة"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 18.12
+    },
+    {
+      "id": "thawra-unchanged",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "planned",
+        "voice": "unattributed",
+        "quote": "بانتظار التعرفة الجديدة"
+      },
+      "stage_correct": false,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 20.02
+    },
+    {
+      "id": "sana-applied-2025",
+      "expected": {
+        "stage": "implemented",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "planned",
+        "voice": "official",
+        "quote": "تبدأ تطبيق التعرفة الجديدة"
+      },
+      "stage_correct": false,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 1.4
+    },
+    {
+      "id": "dialect-complaint",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "rider"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "rider",
+        "quote": "دفعت متل مبارح"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 1.51
+    },
+    {
+      "id": "dialect-rumor",
+      "expected": {
+        "stage": "planned",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "planned",
+        "voice": "unattributed",
+        "quote": "الأجرة رح تنزل بكرا"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 1.53
+    }
+  ]
+}

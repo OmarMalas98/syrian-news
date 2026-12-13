@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إدارة المصادر | كيف نقلوها؟</title><link rel="icon" href="data:,">
+<link rel="stylesheet" href="/app.css"><script src="/admin.js" defer></script>
+</head>
+<body>
+<header><div class="wrap mast"><a href="/">كيف نقلوها<span>؟</span></a><a class="nav-link" href="/">عرض المقارنات</a></div></header>
+<main class="wrap">
+<section class="intro"><h1>إدارة المصادر</h1><p>أضف خلاصات الناشرين وتابع حالة جلبها.</p></section>
+<section class="result admin-form" aria-labelledby="add-title">
+<h2 id="add-title">إضافة مصدر</h2>
+<form id="source-form" class="search">
+<label for="publisher">اسم الناشر</label><input id="publisher" name="name" required maxlength="100">
+<label for="feed-url">رابط خلاصة RSS</label><input id="feed-url" name="url" type="url" dir="ltr" required maxlength="2000" placeholder="https://publisher.example/feed/">
+<p class="hint">استخدم رابط HTTPS للخلاصة. يمكنك تسجيل أكثر من خلاصة للناشر نفسه.</p>
+<button type="submit">إضافة المصدر</button>
+<p id="form-status" role="status" aria-live="polite"></p>
+</form>
+</section>
+<section class="event" aria-labelledby="list-title">
+<div class="toolbar"><h2 id="list-title">الخلاصات المسجّلة</h2><p id="list-status" role="status"></p></div>
+<ul id="sources" class="admin-list"></ul>
+</section>
+</main>
+</body>
+</html>

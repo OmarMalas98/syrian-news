@@ -1,0 +1,51 @@
+name: syrian-news
+
+x-app: &app
+  build: .
+  image: syrian-news-app:local
+  restart: unless-stopped
+  environment: &app-env
+    PGHOST: db
+    PGDATABASE: news
+    PGUSER: news
+    PGPASSWORD: ${POSTGRES_PASSWORD:?Create the local .env first}
+    OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+    NEWS_JAIS_MODEL: ${NEWS_JAIS_MODEL:-hf.co/IFM/Jais-3-3.7B-GGUF:Q4_K_M}
+    NEWS_REFRESH_SECONDS: ${NEWS_REFRESH_SECONDS:-900}
+  depends_on:
+    db:
+      condition: service_healthy
+
+services:
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: news
+      POSTGRES_USER: news
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Create the local .env first}
+    volumes:
+      - news_pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U news -d news"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+  web:
+    <<: *app
+    environment:
+      <<: *app-env
+      NEWS_ADMIN_PASSWORD: ${NEWS_ADMIN_PASSWORD:-}
+    ports:
+      - "127.0.0.1:8770:8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8000/api/health', timeout=3).read()"]
+      interval: 10s
+      timeout: 5s
+      retries: 6
+  worker:
+    <<: *app
+    command: ["python", "worker.py"]
+
+volumes:
+  news_pgdata:

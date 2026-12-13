@@ -1,0 +1,34 @@
+{
+  "model": "hf.co/IFM/Jais-3-3.7B-GGUF:Q4_K_M",
+  "configuration": "400-token limit with prompt-only JSON, no server schema",
+  "total": 6,
+  "stage_correct": 0,
+  "voice_correct": 0,
+  "quote_in_input": 0,
+  "cases": [
+    {
+      "id": "sana-review",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "enab-intent",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "thawra-unchanged",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "sana-applied-2025",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "dialect-complaint",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "dialect-rumor",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
+}

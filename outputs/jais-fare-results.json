@@ -1,0 +1,22 @@
+{
+  "model": "hf.co/IFM/Jais-3-3.7B-GGUF:Q4_K_M",
+  "configuration": "400-token limit with prompt-only JSON, no server schema",
+  "total": 3,
+  "stage_correct": 0,
+  "voice_correct": 0,
+  "quote_in_input": 0,
+  "cases": [
+    {
+      "id": "sana",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "enab",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    },
+    {
+      "id": "thawra",
+      "error": "Expecting value: line 1 column 1 (char 0)"
+    }
+  ]
+}

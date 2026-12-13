@@ -1,0 +1,15 @@
+# Secrets
+.env
+!.env.example
+
+# Scratch files (includes saved publisher pages)
+work/
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs and dumps
+*.err
+*.out
+*.sql.gz

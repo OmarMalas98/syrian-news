@@ -1,0 +1,99 @@
+{
+  "model": "gemma3:1b",
+  "total": 6,
+  "stage_correct": 1,
+  "voice_correct": 4,
+  "quote_in_input": 5,
+  "cases": [
+    {
+      "id": "sana-review",
+      "expected": {
+        "stage": "review",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "review",
+        "voice": "official",
+        "quote": "وزير الإدارة المحلية يوجّه بإعادة دراسة تعرفة النقل الداخلي في المحافظات"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true
+    },
+    {
+      "id": "enab-intent",
+      "expected": {
+        "stage": "planned",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "implemented",
+        "voice": "unattributed",
+        "quote": "نقل"
+      },
+      "stage_correct": false,
+      "voice_correct": false,
+      "quote_in_input": true
+    },
+    {
+      "id": "thawra-unchanged",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "implemented",
+        "voice": "unattributed",
+        "quote": "بعد انخفاض المازوت.. أجور المواصلات ثابتة بانتظار التعرفة الجديدة"
+      },
+      "stage_correct": false,
+      "voice_correct": true,
+      "quote_in_input": true
+    },
+    {
+      "id": "sana-applied-2025",
+      "expected": {
+        "stage": "implemented",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "review",
+        "voice": "official",
+        "quote": "بدأ بالفعل تطبيق تعرفة جديدة"
+      },
+      "stage_correct": false,
+      "voice_correct": true,
+      "quote_in_input": false
+    },
+    {
+      "id": "dialect-complaint",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "rider"
+      },
+      "answer": {
+        "stage": "implemented",
+        "voice": "unattributed",
+        "quote": "السائق قال إنو ما وصله شي عن تخفيض الأجرة."
+      },
+      "stage_correct": false,
+      "voice_correct": false,
+      "quote_in_input": true
+    },
+    {
+      "id": "dialect-rumor",
+      "expected": {
+        "stage": "planned",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "implemented",
+        "voice": "unattributed",
+        "quote": "عم يقولوا إنو الأجرة رح تنزل بكرا، بس ما حدا بيعرف مين طلع هالحكي."
+      },
+      "stage_correct": false,
+      "voice_correct": true,
+      "quote_in_input": true
+    }
+  ]
+}

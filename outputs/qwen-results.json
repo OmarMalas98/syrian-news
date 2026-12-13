@@ -1,0 +1,99 @@
+{
+  "model": "qwen2.5:3b",
+  "total": 6,
+  "stage_correct": 2,
+  "voice_correct": 2,
+  "quote_in_input": 3,
+  "cases": [
+    {
+      "id": "sana-review",
+      "expected": {
+        "stage": "review",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "وزير الإدارة المحلية يوجّه بإعادة دراسة تعرفة النقل الداخلي في المحافظات"
+      },
+      "stage_correct": false,
+      "voice_correct": false,
+      "quote_in_input": true
+    },
+    {
+      "id": "enab-intent",
+      "expected": {
+        "stage": "planned",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "نقل ريف دمشق تعتزم خفض تعرفة 'السرافيس' 20%"
+      },
+      "stage_correct": false,
+      "voice_correct": false,
+      "quote_in_input": false
+    },
+    {
+      "id": "thawra-unchanged",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "الأجور الحالية لم تتغير بحسب النص"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": false
+    },
+    {
+      "id": "sana-applied-2025",
+      "expected": {
+        "stage": "implemented",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "محافظة دمشق تبدأ تطبيق التعرفة الجديدة المخفضة لخطوط النقل الداخلي"
+      },
+      "stage_correct": false,
+      "voice_correct": false,
+      "quote_in_input": true
+    },
+    {
+      "id": "dialect-complaint",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "rider"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "ركبت السرفيس اليوم ودفعت متل مبارح. السائق قال إنو ما وصله شي عن تخفيض الأجرة."
+      },
+      "stage_correct": true,
+      "voice_correct": false,
+      "quote_in_input": true
+    },
+    {
+      "id": "dialect-rumor",
+      "expected": {
+        "stage": "planned",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "الأجرة الحالية لم تتغير بحسب النص"
+      },
+      "stage_correct": false,
+      "voice_correct": true,
+      "quote_in_input": false
+    }
+  ]
+}

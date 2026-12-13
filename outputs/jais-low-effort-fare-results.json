@@ -1,0 +1,58 @@
+{
+  "model": "hf.co/IFM/Jais-3-3.7B-GGUF:Q4_K_M",
+  "configuration": "Native low-effort chat template, English instructions, 640-token cap, parsed prompt-only JSON",
+  "total": 3,
+  "stage_correct": 3,
+  "voice_correct": 3,
+  "quote_in_input": 3,
+  "cases": [
+    {
+      "id": "sana",
+      "expected": {
+        "stage": "review",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "review",
+        "voice": "official",
+        "quote": "إعادة دراسة تعرفة خطوط النقل الداخلي"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 1.65
+    },
+    {
+      "id": "enab",
+      "expected": {
+        "stage": "planned",
+        "voice": "official"
+      },
+      "answer": {
+        "stage": "planned",
+        "voice": "official",
+        "quote": "نية المديرية إصدار قرار بخفض تعرفة"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 1.33
+    },
+    {
+      "id": "thawra",
+      "expected": {
+        "stage": "unchanged",
+        "voice": "unattributed"
+      },
+      "answer": {
+        "stage": "unchanged",
+        "voice": "unattributed",
+        "quote": "استمر العمل بأجور النقل الحالية"
+      },
+      "stage_correct": true,
+      "voice_correct": true,
+      "quote_in_input": true,
+      "seconds": 1.5
+    }
+  ]
+}
